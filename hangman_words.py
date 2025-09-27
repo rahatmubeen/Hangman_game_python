@@ -1,0 +1,22 @@
+word_list = [
+    "python", "variable", "function", "algorithm", "keyboard",
+    "monitor", "internet", "computer", "programmer", "compiler",
+    "notebook", "library", "package", "module", "syntax",
+    "iteration", "recursion", "condition", "exception", "argument",
+    "parameter", "boolean", "integer", "string", "dictionary",
+    "tuple", "list", "set", "array", "object",
+    "class", "method", "inheritance", "polymorphism", "encapsulation",
+    "debugger", "runtime", "terminal", "operator", "expression",
+    "equation", "matrix", "vector", "graph", "node",
+    "binary", "decimal", "hexadecimal", "octal", "stringify",
+    "encryption", "hashing", "sorting", "searching", "merging",
+    "divide", "conquer", "dynamic", "greedy", "stack",
+    "queue", "pointer", "memory", "process", "thread",
+    "server", "client", "socket", "request", "response",
+    "protocol", "domain", "network", "firewall", "router",
+    "switch", "gateway", "latency", "bandwidth", "cloud",
+    "virtual", "machine", "docker", "kubernetes", "linux",
+    "windows", "android", "iphone", "tablet", "browser",
+    "chrome", "firefox", "safari", "explorer", "edge",
+    "google", "amazon", "facebook", "twitter", "youtube"
+]
